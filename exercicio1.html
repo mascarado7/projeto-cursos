@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>System</title>
+
+    <style>
+      body {
+        margin: 0;
+      }
+      .barra {
+        width: 100%;
+        background-color: #333;
+      }
+      .logo {
+        padding-left: 25px;
+        color: #fff;
+      }
+
+      #menu {
+        display: flex;
+        gap: 20px;
+        list-style: none;
+        padding: 0;
+        font-size: 20px;
+        padding-right: 50px;
+        border: none;
+        background: none;
+        color: #fff;
+      }
+      .menu_l {
+        display: flex;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        justify-content: space-between;
+        flex-direction: row;
+        align-items: center;
+        color: #fff;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 450px;
+        padding-top: 20px;
+        padding-bottom: 40px;
+      }
+      .tt1 {
+        font-family: "Black Ops One", system-ui;
+        font-size: 100px;
+        font-style: normal;
+      }
+      #txt1 {
+        font-size: 30px;
+      }
+      #começar {
+        border: none;
+        background-color: #333;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 4px;
+        margin-top: 20px;
+      }
+      .card {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        margin-top: 40px;
+      }
+      .card1,
+      .card2,
+      .card3 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 300px;
+        height: 300px;
+        padding: 20px;
+        margin: 10px;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+      .card1 {
+        background-color: #ff4500;
+        color: #fff;
+      }
+      .card1 button {
+        border: none;
+        background-color: #333;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 4px;
+        margin-top: 20px;
+      }
+      .card2 button {
+        border: none;
+        background-color: #333;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 4px;
+        margin-top: 20px;
+      }
+      .card3 button {
+        border: none;
+        background-color: #333;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 4px;
+        margin-top: 20px;
+      }
+      .card2 {
+        background-color: #0000ff;
+        color: #fff;
+      }
+      .card3 {
+        background-color: #ffd700;
+        color: #fff;
+      }
+      .form1{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 300px;
+        height: 200px;
+        padding: 20px;
+        margin: 10px;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        background-color: #333;
+      }
+      .form1 input {
+        width: 80%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+      }
+      .form1 button {
+        border: none;
+        background-color: #fff;
+        color: #333;
+        padding: 10px 20px;
+        border-radius: 4px;
+        margin-top: 20px;
+        margin-bottom: 43px;
+      }
+      .form1 h2 {
+        color: #fff;
+        margin-top: 50px;
+      }
+    </style>
+    <script type="module" src="./js/main.js"></script>
+    <script type="module" src="./js/menu.js"></script>
+    <script type="module" src="./js/cursos.js"></script>
+    <script type="module" src="./js/cadastro.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="barra">
+        <nav>
+          <div class="logo">
+            <h1>System</h1>
+          </div>
+          <button class="menu" id="menu">Menu</button>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <h1 id="tt1" class="tt1">Aprenda programação</h1>
+      <p id="txt1">Do básico ao avançado</p>
+      <p id="contador" class="contador"></p>
+      
+      
+
+      <section class="card" id="card"></section>
+      <button id="começar" classe="começar">Começar</button>
+      <button id="limpar" class="limpar">Limpar inscrições</button>
+      <button class="login" id="login">Cadastre-se</button>
+      
+
+    </main>
+  </body>
+</html>
